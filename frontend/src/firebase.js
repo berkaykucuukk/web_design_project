@@ -3,7 +3,7 @@ import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyDwXQS3ejfHGkw7Hw9CteD-rqGvc7zFrag",
+  apiKey: "***",
   authDomain: "leather-atelier-3f07d.firebaseapp.com",
   projectId: "leather-atelier-3f07d",
   storageBucket: "leather-atelier-3f07d.firebasestorage.app",
